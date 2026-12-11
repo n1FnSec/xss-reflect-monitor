@@ -52,16 +52,6 @@ Burp Suite 插件：被动发现 XSS 反射点，并逐参数验证回显、测�
 
 **为什么排除 JS/JSON/XML**：JS 反射需要脚本加载上下文和上下文相关转义才可能执行，误报率高；JSON/XML 在浏览器中不执行脚本；纯 XML 已由 Content-Type 排除。
 
-## 测试靶场
-
-配套公网靶场，覆盖插件全部功能，可直接用于验收或复现：
-
-| 靶场 | 地址 | 用途 |
-|---|---|---|
-| 全功能回归 | https://xss-verify-range.app.workbuddy.host/?sharecode=573KMJBY7I | 25 条用例，5 组，含状态重置验收 |
-| 全类型回显 | https://xss-echo-range.app.workbuddy.host/?sharecode=FMGWGP4GYU | 各响应类型的真/假回显 |
-| 逃逸专项 | https://xss-escape-range.app.workbuddy.host/?sharecode=NRMWWT7KIA | 闭合逃逸 + 多参数 |
-| JSON 过滤 | https://json-filter-range.app.workbuddy.host/?sharecode=YSKBHAVTYU | JSON 类型过滤验证 |
 
 ## 构建
 
